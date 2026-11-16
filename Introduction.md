@@ -8,11 +8,9 @@ Instructors have little visibility into how students actually work in an IDE. Th
 
 | Member | Role | Responsibilities | Main packages |
 |--------|------|------------------|---------------|
-| [Name], Dev A | Events and plugin integration | Event model, event types, event factory, error categorisation, BlueJ listeners and menu | `events`, `plugin` |
-| [Name], Dev B | Sessions and summaries | Session model, session tracking, summary computation | `model` |
-| [Name], Dev C | Exporters | JSON exporter, PDF exporter (Strategy-based) | `export` |
-
-> Replace bracketed names and add a one-line summary of each member's contributions (features, tests, docs) before submission.
+| Will Wattley | Events and plugin integration | Event model, event types, event factory, error categorisation, BlueJ listeners and menu | `events`, `plugin` |
+| Geremi Murrien | Sessions and summaries | Session model, session tracking, summary computation | `model` |
+| Ronell Baptiste | Exporters | JSON exporter, PDF exporter (Strategy-based), tests | `export`, 'tests' |
 
 ## Scope
 
