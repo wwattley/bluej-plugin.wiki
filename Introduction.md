@@ -10,7 +10,7 @@ Instructors have little visibility into how students actually work in an IDE. Th
 |--------|------|------------------|---------------|
 | Will Wattley | Events and plugin integration | Event model, event types, event factory, error categorisation, BlueJ listeners and menu | `events`, `plugin` |
 | Geremi Murrien | Sessions and summaries | Session model, session tracking, summary computation | `model` |
-| Ronell Baptiste | Exporters | JSON exporter, PDF exporter (Strategy-based), tests | `export`, 'tests' |
+| Ronell Baptiste | Exporters | JSON exporter, PDF exporter (Strategy-based), tests | `export`, `test` |
 
 ## Scope
 
