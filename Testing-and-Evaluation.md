@@ -27,15 +27,11 @@ mvn test
 
 ## Results
 
-Record the output of `mvn test` here before submission.
-
 | Run date | Tests run | Failures | Errors | Skipped |
 |----------|-----------|----------|--------|---------|
 | | | | | |
 
 ## Coverage
-
-Add the JaCoCo plugin to the pom, run `mvn test jacoco:report`, and record line coverage:
 
 | Package | Line coverage |
 |---------|---------------|
@@ -68,7 +64,3 @@ Add the JaCoCo plugin to the pom, run `mvn test jacoco:report`, and record line 
 | JSON export | Yes | Tested |
 | PDF export | Partial | Header and error chart; timeline and active/idle chart stubbed |
 | Real student/session IDs | No | Placeholders |
-
-## Demo
-
-Demo video: **[add link]**. Check that it opens without signing in.
